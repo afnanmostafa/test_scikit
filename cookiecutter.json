@@ -1,0 +1,8 @@
+{
+  "project_name": "test-scikit",
+  "github_username_or_orgname": "afnanmostafa",
+  "github_repo_name": "test_scikit",
+  "conda_pypi_package_dist_name": "test-scikit",
+  "package_dir_name": "test_scikit",
+  "contributors": "Afnan Mostafa"
+}
